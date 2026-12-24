@@ -13,6 +13,6 @@
 ====== ➡️午夜 | 无用个_986288 ======,#genre#
 
 # ===== 下面三行是示例，换成你自己的地址，不要了直接删 =====
-CCTV1,http://example.com/live/cctv1.m3u8,央视
-湖南卫视,http://example.com/live/hunan.m3u8,卫视
-我的自建台,http://example.com:8080/live/mine.m3u8,自建
+李一桐,https://tdmt9rb9o7z0euxd.ybfzsb.com/newhd/202606/6a38b68cbe30072b672b27a5/hls/index.m3u8,AI换脸
+李一桐,https://tdmt9rb9o7z0euxd.ybfzsb.com/newhd/202606/6a38b68abe30072b672b27a4/hls/index.m3u8,AI换脸
+李一桐诱惑房东,https://tdmt9rb9o7z0euxd.ybfzsb.com/newhd/202606/6a38b67dbe30072b672b27a0/hls/index.m3u8,AI换脸
