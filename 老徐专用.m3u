@@ -1,0 +1,9 @@
+#EXTM3U
+#PLAYLIST:老徐专用
+====== ➡️午夜 | 无用个_986288 ======,#genre#
+#EXTINF:-1 tvg-name="CCTV1" group-title="央视",CCTV1
+http://example.com/live/cctv1.m3u8
+#EXTINF:-1 tvg-name="湖南卫视" group-title="卫视",湖南卫视
+http://example.com/live/hunan.m3u8
+#EXTINF:-1 tvg-name="我的自建台" group-title="自建",我的自建台
+http://example.com:8080/live/mine.m3u8
