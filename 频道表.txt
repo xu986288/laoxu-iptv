@@ -1,16 +1,35 @@
 # ==================== 老徐专用 · 频道表 ====================
-# 改这个文件 → 保存 → 双击「更新频道表.bat」→ 半分钟后自动生效
+# 改这个文件 → 保存 → GitHub 会自动重新生成「老徐专用.m3u」（约 30 秒）
 #
 # 一行一个台，格式：名字,地址
 # 也可以写分组：名字,地址,分组
 # 想带台标：名字,地址,分组,台标图片地址
 #
-# 以 # 开头的行都是说明，不会被生成
+# 以 # 开头的行都是说明，不会被生成；英文逗号 / 中文逗号 / Tab / 竖线 都能当分隔符
 # 地址要是 http:// 或 https:// 开头的直链（.m3u8 / .flv / .ts 都行）
 #
-# 下面这行是「分组标题」：播放器列表里那行点开是一堆台的标题。
-# 地址写 #genre# 就行，它下面那些台会归进这一组。
-====== ➡️午夜 | 无用个_986288 ======,#genre#
-https://tdmt9rb9o7z0euxd.ybfzsb.com/newhd/202606/6a38b68cbe30072b672b27a5/hls/index.m3u8,AI换脸李一桐
-https://tdmt9rb9o7z0euxd.ybfzsb.com/newhd/202606/6a38b68abe30072b672b27a4/hls/index.m3u8,AI换脸李一桐
-https://tdmt9rb9o7z0euxd.ybfzsb.com/newhd/202606/6a38b67dbe30072b672b27a0/hls/index.m3u8,AI换脸李一桐诱惑房东
+# 想插一行「分组标题」（播放器列表里那行点开是一堆台的标题）：地址写 #genre# 就行，
+# 它下面那些台会归进这一组。分组标题只用一处，别和第三列的分组名混用，否则播放器分组会打架。
+
+# ==================== 央视 1-17（实测可播）====================
+央视,#genre#
+CCTV1 综合,https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8,央视
+CCTV2 财经,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8?p=GITV&area=GD_CUCC,央视
+CCTV3 综艺,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8?p=GITV&area=GD_CUCC,央视
+CCTV4 中文国际,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8?p=GITV&area=GD_CUCC,央视
+CCTV5 体育,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8?p=GITV&area=GD_CUCC,央视
+CCTV6 电影,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8?p=GITV&area=GD_CUCC,央视
+CCTV7 国防军事,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8?p=GITV&area=GD_CUCC,央视
+CCTV8 电视剧,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8?p=GITV&area=GD_CUCC,央视
+CCTV9 纪录,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8?p=GITV&area=GD_CUCC,央视
+CCTV10 科教,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8?p=GITV&area=GD_CUCC,央视
+CCTV11 戏曲,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8?p=GITV&area=GD_CUCC,央视
+CCTV12 社会与法,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8?p=GITV&area=GD_CUCC,央视
+CCTV13 新闻,https://event.pull.hebtv.com/jishi/cp1.m3u8,央视
+CCTV14 少儿,https://event.pull.hebtv.com/jishi/cp2.m3u8,央视
+CCTV15 音乐,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8?p=GITV&area=GD_CUCC,央视
+CCTV17 农业农村,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8?p=GITV&area=GD_CUCC,央视
+
+# ==================== 卫视 / 港澳台 / 其它，往这下面加 ====================
+# 写法：湖南卫视,http://xxx.m3u8,卫视
+# 分组名自己起，写完保存，30 秒后生效。
