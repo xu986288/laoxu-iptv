@@ -4,11 +4,21 @@
 
 ## 我的订阅地址
 
+主用（改完立刻生效）：
+
 ```
-https://raw.githubusercontent.com/你的用户名/laoxu-iptv/main/老徐专用.m3u
+https://ghproxy.net/https://raw.githubusercontent.com/xu986288/laoxu-iptv/main/老徐专用.m3u
 ```
 
-（把「你的用户名」换成你自己的，这一行粘到播放器的「添加订阅 / 自定义源」里）
+备用：
+
+```
+https://gh-proxy.com/https://raw.githubusercontent.com/xu986288/laoxu-iptv/main/老徐专用.m3u
+https://gcore.jsdelivr.net/gh/xu986288/laoxu-iptv@main/老徐专用.m3u
+https://fastly.jsdelivr.net/gh/xu986288/laoxu-iptv@main/老徐专用.m3u
+```
+
+> `raw.githubusercontent.com` 直连在国内多数网络打不开，所以套一层 ghproxy；jsDelivr 那两条有缓存（最长 12 小时），当备用。
 
 ## 怎么加台 / 改台
 
