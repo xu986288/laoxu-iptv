@@ -1,0 +1,33 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="CCTV1 综合" group-title="央视",CCTV1 综合
+https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
+#EXTINF:-1 tvg-name="CCTV2 财经" group-title="央视",CCTV2 财经
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8?p=GITV&area=GD_CUCC
+#EXTINF:-1 tvg-name="CCTV3 综艺" group-title="央视",CCTV3 综艺
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8?p=GITV&area=GD_CUCC
+#EXTINF:-1 tvg-name="CCTV4 中文国际" group-title="央视",CCTV4 中文国际
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8?p=GITV&area=GD_CUCC
+#EXTINF:-1 tvg-name="CCTV5 体育" group-title="央视",CCTV5 体育
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8?p=GITV&area=GD_CUCC
+#EXTINF:-1 tvg-name="CCTV6 电影" group-title="央视",CCTV6 电影
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8?p=GITV&area=GD_CUCC
+#EXTINF:-1 tvg-name="CCTV7 国防军事" group-title="央视",CCTV7 国防军事
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8?p=GITV&area=GD_CUCC
+#EXTINF:-1 tvg-name="CCTV8 电视剧" group-title="央视",CCTV8 电视剧
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8?p=GITV&area=GD_CUCC
+#EXTINF:-1 tvg-name="CCTV9 纪录" group-title="央视",CCTV9 纪录
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8?p=GITV&area=GD_CUCC
+#EXTINF:-1 tvg-name="CCTV10 科教" group-title="央视",CCTV10 科教
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8?p=GITV&area=GD_CUCC
+#EXTINF:-1 tvg-name="CCTV11 戏曲" group-title="央视",CCTV11 戏曲
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8?p=GITV&area=GD_CUCC
+#EXTINF:-1 tvg-name="CCTV12 社会与法" group-title="央视",CCTV12 社会与法
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8?p=GITV&area=GD_CUCC
+#EXTINF:-1 tvg-name="CCTV13 新闻" group-title="央视",CCTV13 新闻
+https://event.pull.hebtv.com/jishi/cp1.m3u8
+#EXTINF:-1 tvg-name="CCTV14 少儿" group-title="央视",CCTV14 少儿
+https://event.pull.hebtv.com/jishi/cp2.m3u8
+#EXTINF:-1 tvg-name="CCTV15 音乐" group-title="央视",CCTV15 音乐
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8?p=GITV&area=GD_CUCC
+#EXTINF:-1 tvg-name="CCTV17 农业农村" group-title="央视",CCTV17 农业农村
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8?p=GITV&area=GD_CUCC
