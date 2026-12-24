@@ -11,8 +11,6 @@
 # 下面这行是「分组标题」：播放器列表里那行点开是一堆台的标题。
 # 地址写 #genre# 就行，它下面那些台会归进这一组。
 ====== ➡️午夜 | 无用个_986288 ======,#genre#
-
-# ===== 下面三行是示例，换成你自己的地址，不要了直接删 =====
-李一桐,https://tdmt9rb9o7z0euxd.ybfzsb.com/newhd/202606/6a38b68cbe30072b672b27a5/hls/index.m3u8,AI换脸
-李一桐,https://tdmt9rb9o7z0euxd.ybfzsb.com/newhd/202606/6a38b68abe30072b672b27a4/hls/index.m3u8,AI换脸
-李一桐诱惑房东,https://tdmt9rb9o7z0euxd.ybfzsb.com/newhd/202606/6a38b67dbe30072b672b27a0/hls/index.m3u8,AI换脸
+https://tdmt9rb9o7z0euxd.ybfzsb.com/newhd/202606/6a38b68cbe30072b672b27a5/hls/index.m3u8,AI换脸李一桐
+https://tdmt9rb9o7z0euxd.ybfzsb.com/newhd/202606/6a38b68abe30072b672b27a4/hls/index.m3u8,AI换脸李一桐
+https://tdmt9rb9o7z0euxd.ybfzsb.com/newhd/202606/6a38b67dbe30072b672b27a0/hls/index.m3u8,AI换脸李一桐诱惑房东
