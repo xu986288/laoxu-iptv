@@ -31,3 +31,7 @@ https://event.pull.hebtv.com/jishi/cp2.m3u8
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8?p=GITV&area=GD_CUCC
 #EXTINF:-1 tvg-name="CCTV17 农业农村" group-title="央视",CCTV17 农业农村
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8?p=GITV&area=GD_CUCC
+#EXTINF:-1 tvg-name="AI换脸李一桐" group-title="未分组",AI换脸李一桐
+https://tdmt9rb9o7z0euxd.ybfzsb.com/newhd/202606/6a38b68cbe30072b672b27a5/hls/index.m3u8
+#EXTINF:-1 tvg-name="AI换脸李一桐诱惑房东" group-title="未分组",AI换脸李一桐诱惑房东
+https://tdmt9rb9o7z0euxd.ybfzsb.com/newhd/202606/6a38b67dbe30072b672b27a0/hls/index.m3u8
