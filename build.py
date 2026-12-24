@@ -29,6 +29,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 TABLE = "频道表.txt"
 OUT = "老徐专用.m3u"
+OUT_COMPAT = "laoxu.m3u"          # 兼容版：英文文件名、不带分组标题行，给影视仓 / TVBox 这类 App 用
 PLAYLIST_NAME = "老徐专用"
 DEFAULT_GROUP = "未分组"
 
@@ -123,6 +124,27 @@ def build(rows) -> str:
     return "\r\n".join(out) + "\r\n"
 
 
+def build_compat(rows) -> str:
+    """兼容版：最朴素的写法，只靠 group-title 分组，不放 #genre# 行、不放 #PLAYLIST
+
+    影视仓 / TVBox 这类 App 解析 #genre# 行的时候容易把分组标题当成一个「没有地址的频道」，
+    结果整份列表只出 1 个台。所以另存一份干净的给它们用。
+    """
+    out = ["#EXTM3U"]
+    seen = set()
+    for r in rows:
+        if r["kind"] != "channel" or r["addr"] in seen:
+            continue
+        seen.add(r["addr"])
+        attrs = ['tvg-name="%s"' % r["name"]]
+        if r["logo"]:
+            attrs.append('tvg-logo="%s"' % r["logo"])
+        attrs.append('group-title="%s"' % (r["group"] or DEFAULT_GROUP))
+        out.append("#EXTINF:-1 %s,%s" % (" ".join(attrs), r["name"]))
+        out.append(r["addr"])
+    return "\r\n".join(out) + "\r\n"
+
+
 def main() -> int:
     table = os.path.join(HERE, TABLE)
     if not os.path.exists(table):
@@ -137,7 +159,13 @@ def main() -> int:
     with open(out_path, "w", encoding="utf-8", newline="") as f:
         f.write(text)
 
+    compat = build_compat(rows)
+    comp_path = os.path.join(HERE, OUT_COMPAT)
+    with open(comp_path, "w", encoding="utf-8", newline="") as f:
+        f.write(compat)
+
     print("已生成 %s：%d 个频道，%d 个分组标题" % (OUT, len(channels), len(genres)))
+    print("已生成 %s（兼容版，给影视仓/TVBox）：%d 个频道" % (OUT_COMPAT, compat.count("#EXTINF")))
     for no, line, why in skipped:
         print("  跳过第 %d 行（%s）：%s" % (no, why, line[:60]))
     if not channels:
